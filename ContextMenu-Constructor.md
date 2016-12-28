@@ -1,4 +1,3 @@
-#ContextMenu Constructor#
 ##Usage##
 ```JavaScript
 new ContextMenu(arguments);
